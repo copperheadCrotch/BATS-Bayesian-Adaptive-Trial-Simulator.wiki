@@ -1,0 +1,1 @@
+BATS is a quick and user-friendly software to run Bayesian Adaptive Trial Simulation.
