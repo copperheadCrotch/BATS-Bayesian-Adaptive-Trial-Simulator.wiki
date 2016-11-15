@@ -10,7 +10,7 @@ Roadmap
 #### 1.0
 - [x] Gamma approach to generate beta random variables
 - [x] Create look-up table for posterior probability
-- [x] Bayesian Multi-Arm Multi-Stage Design
+- [x] Bayesian Multi-Arm Multi-Stage Design with binary endpoints
 - [x] Posterior probability
 - [x] Posterior predictive probability using Bisection
 - [x] Output log/table/plots
