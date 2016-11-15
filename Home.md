@@ -8,12 +8,13 @@ Roadmap
 
 ### Features
 #### 0.1.0
-* Gamma approach to generate beta random variables
-* Create look-up table for posterior probability
-* Bayesian Multi-Arm Multi-Stage Design
-* Posterior probability
-* Posterior predictive probability using Bisection
-* Output log/table/plots
+- [x] Gamma approach to generate beta random variables
+- [x] Create look-up table for posterior probability
+- [x] Bayesian Multi-Arm Multi-Stage Design
+- [x] Posterior probability
+- [x] Posterior predictive probability using Bisection
+- [x] Output log/table/plots
+
 #### 0.1.2
-* Informative prior
-* Changing futility/efficacy boundaries
+- [] Informative prior
+- [] Changing futility/efficacy boundaries
