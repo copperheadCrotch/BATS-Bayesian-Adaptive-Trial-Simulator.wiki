@@ -16,5 +16,5 @@ Roadmap
 - [x] Output log/table/plots
 
 #### 0.1.2
-- [] Informative prior
-- [] Changing futility/efficacy boundaries
+- [ ] Informative prior
+- [ ] Changing futility/efficacy boundaries
