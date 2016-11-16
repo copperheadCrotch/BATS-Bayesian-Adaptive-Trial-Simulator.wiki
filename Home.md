@@ -16,6 +16,7 @@ Roadmap
 - [x] Output log/table/plots
 
 #### 1.1
+- [ ] Job task interface, which allows user to get access to results from previous tasks.
 - [ ] Formulas for Bayeisan A/B testing
 - [ ] Informative prior
 - [ ] Changing futility/efficacy boundaries
