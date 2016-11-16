@@ -16,5 +16,6 @@ Roadmap
 - [x] Output log/table/plots
 
 #### 1.1
+- [ ] Formulas for Bayeisan A/B testing
 - [ ] Informative prior
 - [ ] Changing futility/efficacy boundaries
