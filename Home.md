@@ -20,3 +20,4 @@ Roadmap
 - [ ] Formulas for Bayeisan A/B testing
 - [ ] Informative prior
 - [ ] Changing futility/efficacy boundaries
+- [ ] Make binary installer for BATS
